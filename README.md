@@ -1,6 +1,6 @@
-**🔍 ReddiScope**
+**🔍 ReddiScope AI**
 
-ReddiScope is a simple full-stack web application that allows users to search and explore Reddit discussions based on keywords. It fetches real-time data from Reddit and displays relevant posts in a clean and user-friendly interface.
+ReddiScope AI is a simple full-stack web application that allows users to search and explore Reddit discussions based on keywords. It fetches real-time data from Reddit and displays relevant posts in a clean and user-friendly interface.
 
 **📌 Features**
 
@@ -46,7 +46,7 @@ reddit-scraper/
 
 **⚙️ Installation & Setup**
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/reddiscope.git
+git clone https://github.com/your-username/reddiscope ai.git
 cd reddiscope
 
 2️⃣ Install Dependencies
