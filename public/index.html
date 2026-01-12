@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ReddiScope AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-theme="dark">
+  <div class="ai-bg"></div>
+
+  <header>
+    <div class="logo">
+      <span>🧠</span>
+      <h1>ReddiScope AI</h1>
+    </div>
+
+    <button id="themeToggle">☀️</button>
+  </header>
+
+  <main class="glass">
+    <p class="subtitle">
+      Discover intelligent Reddit discussions with an AI-styled interface
+    </p>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="keyword"
+        placeholder="Search topics like Healthcare AI, ML, Robotics..."
+      />
+      <button onclick="searchPosts()">Search</button>
+    </div>
+
+    <div id="loader" class="loader hidden"></div>
+    <div id="results"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+/* ===== AI Color Themes ===== */
+body[data-theme="dark"] {
+  --bg-main: #020617;
+  --bg-glass: rgba(15, 23, 42, 0.85);
+  --card: #0f172a;
+  --text: #e5e7eb;
+  --accent: #22d3ee;
+  --glow: #38bdf8;
+}
+
+body[data-theme="light"] {
+  --bg-main: #eef2ff;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+  --card: #f8fafc;
+  --text: #0f172a;
+  --accent: #6366f1;
+  --glow: #818cf8;
+}
+
+/* ===== Base ===== */
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, var(--accent), var(--bg-main));
+  color: var(--text);
+  min-height: 100vh;
+  transition: all 0.4s ease;
+}
+
+/* Animated AI background */
+.ai-bg {
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(120deg, transparent, var(--accent), transparent),
+    radial-gradient(circle at bottom, var(--glow), transparent);
+  opacity: 0.15;
+  animation: pulse 10s infinite alternate;
+  z-index: -1;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+}
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo h1 {
+  margin: 0;
+  font-weight: 600;
+}
+
+#themeToggle {
+  font-size: 22px;
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+/* Glass container */
+.glass {
+  max-width: 950px;
+  margin: 40px auto;
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+  transform: perspective(1400px) rotateX(3deg);
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  opacity: 0.85;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  gap: 14px;
+  margin: 30px 0;
+}
+
+input {
+  flex: 1;
+  padding: 16px;
+  font-size: 16px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  background: var(--card);
+  color: var(--text);
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--accent);
+}
+
+button {
+  padding: 16px 28px;
+  background: linear-gradient(135deg, var(--accent), var(--glow));
+  border: none;
+  color: #020617;
+  border-radius: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px var(--glow);
+}
+
+/* Loader */
+.loader {
+  width: 52px;
+  height: 52px;
+  border: 6px solid var(--card);
+  border-top: 6px solid var(--accent);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 30px auto;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Cards */
+.post {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.post:hover {
+  transform: perspective(900px) rotateX(6deg) translateY(-8px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+.post h3 {
+  margin-top: 0;
+}
+
+.post a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
